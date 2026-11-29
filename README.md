@@ -17,8 +17,7 @@
 - 🌐 I build web and mobile applications.
 - 📊 I'm currently learning **data science**.
 - 🚀 Always open to learning new technologies.
-- 🏆 The most comprehensive project I've worked on: Testinium's **Oobeya** project.
-- 📫 Reach me at: **barandogan547@gmail.com**
+
 
 <br>
 
