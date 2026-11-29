@@ -1,26 +1,28 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=220&section=header&text=Baran%20Do%C4%9Fan&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20Data%20Science%20Enthusiast&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=220&section=header&text=Baran%20Dogan&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20Data%20Science%20Enthusiast&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://github.com/Barandn0">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=760&lines=Merhaba%2C+ben+Baran+%F0%9F%91%8B;%C4%B0stanbul+Sa%C4%9Fl%C4%B1k+ve+Teknoloji+%C3%9Cniversitesi%27nde+%C3%B6%C4%9Frenciyim;Web+%26+Mobil+Geli%C5%9Ftiricisi" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Baran+%F0%9F%91%8B;Student+at+Istanbul+Health+and+Technology+University;Web+%26+Mobile+Developer;Open+to+learning+new+technologies+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
-
 
 </div>
 
 <br>
 
-## 👨‍💻 Hakkımda
+## 👨‍💻 About Me
 
-- 🎓 **İstanbul Sağlık ve Teknoloji Üniversitesi**'nde öğrenciyim.
-- 💼 **Testinium** şirketinde staj yaptım ve gerçek bir ürün üzerinde çalışma deneyimi kazandım.
-- 🌐 Web ve mobil uygulamalar geliştiriyorum.
-- 📊 Şu anda **veri bilimi** alanında kendimi geliştiriyorum.
-- 🚀 Yeni teknolojiler öğrenmeye her zaman açığım.
+- 🎓 I'm a student at **Istanbul Health and Technology University**.
+- 💼 I completed an internship at **Testinium**, gaining experience working on a real product.
+- 🌐 I build web and mobile applications.
+- 📊 I'm currently learning **data science**.
+- 🚀 Always open to learning new technologies.
+- 🏆 The most comprehensive project I've worked on: Testinium's **Oobeya** project.
+- 📫 Reach me at: **barandogan547@gmail.com**
+
 <br>
 
-## 🛠️ Teknoloji Yığınım
+## 🛠️ Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=java,python,cpp,c,html,css,git,github&theme=dark" />
@@ -28,17 +30,14 @@
 
 <br>
 
-
-<br>
-
-## 📌 Öne Çıkan Proje
+## 📌 Featured Project
 
 ### 🧩 Oobeya — Testinium
-Oobeya, yazılım ekiplerinin GitHub, GitLab, Jira, SonarQube gibi DevOps araçlarına entegre olarak kodlama süreçlerini, verimliliği ve teknik borcu tek bir dashboard üzerinden ölçen bir mühendislik zekâsı (engineering intelligence) platformudur. Testinium'daki stajım boyunca bu ürünün geliştirme sürecinde yer aldım ve gerçek dünya yazılım mühendisliği pratiklerini deneyimledim.
+Oobeya is an engineering intelligence platform that integrates with DevOps tools such as GitHub, GitLab, Jira, and SonarQube to measure coding activity, productivity, and technical debt in a single dashboard. During my internship at Testinium, I was involved in the development process of this product and experienced real-world software engineering practices.
 
 <br>
 
-## 📊 GitHub İstatistikleri
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -57,7 +56,7 @@ Oobeya, yazılım ekiplerinin GitHub, GitLab, Jira, SonarQube gibi DevOps araçl
 
 <br>
 
-## 📬 Bana Ulaşmak İçin
+## 📬 Contact
 
 <div align="center">
 
@@ -74,7 +73,7 @@ Oobeya, yazılım ekiplerinin GitHub, GitLab, Jira, SonarQube gibi DevOps araçl
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=Barandn0&color=58A6FF&style=flat-square&label=Profil+Görüntülenme)
+![Profile Views](https://komarev.com/ghpvc/?username=Barandn0&color=58A6FF&style=flat-square&label=Profile+Views)
 
 </div>
 
