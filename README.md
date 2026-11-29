@@ -17,9 +17,6 @@
 - 🌐 Web ve mobil uygulamalar geliştiriyorum.
 - 📊 Şu anda **veri bilimi** alanında kendimi geliştiriyorum.
 - 🚀 Yeni teknolojiler öğrenmeye her zaman açığım.
-- 🏆 Üzerinde çalıştığım en kapsamlı proje: Testinium'un **Oobeya** projesi.
-- 📫 Bana ulaşmak için: **barandogan547@gmail.com**
-
 <br>
 
 ## 🛠️ Teknoloji Yığınım
