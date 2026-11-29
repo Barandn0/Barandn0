@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=220&section=header&text=Baran%20Do%C4%9Fan&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20Data%20Science%20Enthusiast&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://github.com/Barandn0">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=Merhaba%2C+ben+Baran+%F0%9F%91%8B;Web+%26+Mobil+Geli%C5%9Ftiricisi;Veri+Bilimi+%C3%96%C4%9Freniyorum;Yeni+Teknolojilere+A%C3%A7%C4%B1%C4%B1m+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=Merhaba%2C+ben+Baran+%F0%9F%91%8B;%C4%B0stanbul+Sa%C4%9Fl%C4%B1k+ve+Teknoloji+%C3%9Cniversitesi%27nde+%C3%B6%C4%9Frenciyim;Web+%26+Mobil+Geli%C5%9Ftiricisi" alt="Typing SVG" />
 </a>
 
 </div>
